@@ -120,7 +120,7 @@ export default function Home() {
                 <span className={styles.csChips}>Content Strategy · Localization · Taxonomy Design</span>
               </div>
               <p className={styles.csTitle}>
-                Unifying naming architecture across Messenger and Instagram
+                Unifying community messaging naming architecture across Messenger and Instagram
               </p>
               <p className={styles.csDesc}>
                 Reconciling years of fragmented, redundant naming across Instagram and Messenger into a
@@ -163,8 +163,7 @@ export default function Home() {
               <span className={styles.highlightsCategory}>Micro-learning game design</span>
               <p className={styles.highlightsTitle}>Commas game</p>
               <p className={styles.highlightsDesc}>
-                End-to-end design of a grammar mini-game that reached 50K monthly users and
-                ranked 4th of 44 for user satisfaction.
+                End-to-end design of a grammar mini-game that ranked 4th of 44 for user satisfaction.
               </p>
             </div>
             <div className={styles.highlightsCard}>

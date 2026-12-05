@@ -91,7 +91,7 @@ export default function Highlights() {
                 <div className={styles.subGroup}>
                   <span className={styles.subLabel}>OUTCOME</span>
                   <p className={styles.outcomeBody}>
-                    50K+ monthly users. Ranked 4th out of 44 for positive user feedback.
+                    Ranked 4th out of 44 for positive user feedback.
                   </p>
                 </div>
               </div>
@@ -143,9 +143,9 @@ export default function Highlights() {
               <div className={styles.tryThemOut}>
                 <span className={styles.subLabel}>TRY THEM OUT</span>
                 <div className={styles.tryLinks}>
-                  <a href="#" className={styles.tryLink}><span>Classify logical fallacies</span> <span className={styles.arrow}>→</span></a>
-                  <a href="#" className={styles.tryLink}><span>Compare literary illustrations</span> <span className={styles.arrow}>→</span></a>
-                  <a href="#" className={styles.tryLink}><span>Correct errors in everyday use</span> <span className={styles.arrow}>→</span></a>
+                  <a href="https://www.ixl.com/ela/grade-6/classify-logical-fallacies" target="_blank" rel="noopener noreferrer" className={styles.tryLink}><span>Classify logical fallacies</span> <span className={styles.arrow}>→</span></a>
+                  <a href="https://www.ixl.com/ela/grade-6/compare-illustrations-of-literary-and-historical-subjects" target="_blank" rel="noopener noreferrer" className={styles.tryLink}><span>Compare literary illustrations</span> <span className={styles.arrow}>→</span></a>
+                  <a href="https://www.ixl.com/ela/grade-9/correct-errors-in-everyday-use" target="_blank" rel="noopener noreferrer" className={styles.tryLink}><span>Correct errors in everyday use</span> <span className={styles.arrow}>→</span></a>
                 </div>
               </div>
             </div>

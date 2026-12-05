@@ -24,7 +24,7 @@ export default function NamingArchitecture() {
                     </span>
                   </div>
                   <h1 className={styles.heroTitle}>
-                    Unifying naming architecture across Messenger and Instagram
+                    Unifying community messaging naming architecture across Messenger and Instagram
                   </h1>
                 </div>
                 <p className={styles.heroSubhead}>

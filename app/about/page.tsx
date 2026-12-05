@@ -17,8 +17,9 @@ export default function About() {
             A designer who started<br />in the classroom
           </h1>
           <p className={styles.heroSubhead}>
-            I&rsquo;ve designed at scale for Meta, Autodesk, and Elevate, but the
-            foundation was built teaching bilingual elementary school in DC.
+            I&rsquo;ve designed at scale for Meta, IXL, and an award-winning
+            brain-training app, but the foundation was built teaching bilingual
+            elementary school in DC.
           </p>
         </div>
       </section>
@@ -84,7 +85,7 @@ export default function About() {
               <h2 className={styles.careerTitle}>Career</h2>
               <div className={styles.itemList}>
                 <div className={styles.item}>
-                  <span className={styles.itemHeader}>Staff Content Designer</span>
+                  <span className={styles.itemHeader}>Senior Content Designer</span>
                   <span className={styles.itemSub}>Messenger @ Meta</span>
                 </div>
                 <div className={styles.item}>
@@ -111,7 +112,7 @@ export default function About() {
               <h2 className={styles.careerTitle}>Education</h2>
               <div className={styles.itemList}>
                 <div className={styles.item}>
-                  <span className={styles.itemHeader}>M.Ed., Education</span>
+                  <span className={styles.itemHeader}>M.A., Education &amp; Human Development</span>
                   <span className={styles.itemSub}>George Washington University · 2010</span>
                 </div>
                 <div className={styles.item}>
@@ -144,7 +145,7 @@ export default function About() {
               <div className={styles.skillItem}>
                 <span className={styles.skillLabel}>Languages</span>
                 <span className={styles.skillValue}>
-                  English (native), Spanish (conversational), Cantonese (heritage)
+                  English (native), Spanish (professional working proficiency), Cantonese (heritage)
                 </span>
               </div>
 
