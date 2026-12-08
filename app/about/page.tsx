@@ -138,7 +138,7 @@ export default function About() {
               <div className={styles.skillItem}>
                 <span className={styles.skillLabel}>Design tools</span>
                 <span className={styles.skillValue}>
-                  Figma, InDesign, Illustrator, Canva, Sketch
+                  Figma, InDesign, Illustrator, Canva
                 </span>
               </div>
 
@@ -189,8 +189,8 @@ export default function About() {
                 Developing an original mobile game about media literacy and persuasion
               </p>
               <p>
-                Uses AI as a thinking partner and accelerant: built this site with
-                Claude Code
+                Designing human-in-the-loop AI content workflows and conversational
+                experiences; built this site with Claude Code and Gemini CLI.
               </p>
             </div>
             <div className={styles.personalImage}>
@@ -212,7 +212,7 @@ export default function About() {
         <div className={styles.footer}>
           <span>© 2026 Allen Chong</span>
           <div className={styles.footerLinks}>
-            <a href="https://linkedin.com/in/allenchong" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/allenwchong/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://allenchong.substack.com" target="_blank" rel="noopener noreferrer">Substack</a>
             <button onClick={openContactForm} className={styles.footerLinkButton}>Contact</button>
           </div>

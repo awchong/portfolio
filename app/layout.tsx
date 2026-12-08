@@ -20,7 +20,7 @@ const instrumentSans = Instrument_Sans({
 
 export const metadata: Metadata = {
   title: "Allen Chong",
-  description: "UX and content designer. Instructive & impactful, by design.",
+  description: "Senior content designer and learning strategist. Instructive & impactful, by design.",
 };
 
 export default function RootLayout({

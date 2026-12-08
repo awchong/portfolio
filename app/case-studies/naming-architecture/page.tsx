@@ -43,7 +43,9 @@ export default function NamingArchitecture() {
                     While the taxonomy work was collaborative, I owned the naming architecture
                     for my pillar, drove alignment across teams, brokered agreement on shared
                     vocabulary, and led the linguistic audit for my pillar, one of the building blocks
-                    of the unified system.                  </p>
+                    of the unified system. The naming change applied across all Instagram and
+                    Messenger product orgs and teams that touched community messaging.
+                  </p>
                 </div>
               </div>
             </div>
@@ -111,6 +113,8 @@ export default function NamingArchitecture() {
                     Engineering, Product, and Legal provided a locked term database, reducing naming
                     negotiation cycles
                   </li>
+                  <li>Leadership approved the naming architecture as the cross-product standard</li>
+                  <li>Engineering committed to implementation across all teams that touched community messaging</li>
                   <li>Naming system designed to scale into new verticals without future renames</li>
                 </ul>
               </div>
@@ -147,7 +151,7 @@ export default function NamingArchitecture() {
           <span>© 2026 Allen Chong</span>
           <div className={styles.footerLinks}>
             <a
-              href="https://linkedin.com/in/allenchong"
+              href="https://www.linkedin.com/in/allenwchong/"
               target="_blank"
               rel="noopener noreferrer"
             >

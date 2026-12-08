@@ -142,7 +142,7 @@ export default function ParadigmShift() {
           <span>© 2026 Allen Chong</span>
           <div className={styles.footerLinks}>
             <a
-              href="https://linkedin.com/in/allenchong"
+              href="https://www.linkedin.com/in/allenwchong/"
               target="_blank"
               rel="noopener noreferrer"
             >
