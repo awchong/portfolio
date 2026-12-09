@@ -41,7 +41,9 @@ export default function ParadigmShift() {
                     I was the sole content designer on this zero-to-one launch, a company-level
                     priority. Working across Product, Design, Research, and Legal, I owned the
                     product identity, the new user experience, and the trust and safety content
-                    strategy from the ground up.
+                    strategy from the ground up. Communities was a mobile-first product: all of
+                    my work on it shipped on mobile, with a part-time web designer handling fast
+                    follows for web parity.
                   </p>
                 </div>
               </div>
@@ -67,7 +69,7 @@ export default function ParadigmShift() {
         <div className="container">
           <span className={styles.sectionLabel}>Challenge</span>
           <p className={styles.challengeBody}>
-            Messenger has always meant private communication between friends and family — a mental
+            Messenger has always meant private communication between friends and family, a mental
             model reinforced by the rollout of end-to-end encryption in 2023–24. Messenger
             Communities introduced something categorically different: semi-public, interest-based
             groups that anyone could discover and join. The product didn&rsquo;t need better copy.
@@ -92,12 +94,12 @@ export default function ParadigmShift() {
               <div className={styles.outcomeResults}>
                 <span className={styles.sectionLabel}>Outcome</span>
                 <ul className={styles.outcomeList}>
-                  <li>~23% lift in community creation within 6 weeks of NUX launch</li>
+                  <li>~23% rise in new community creation within 6 weeks of NUX launch, correlated with the new value props</li>
                   <li>
-                    ~14% increase in new community creation the month following trust &amp; safety
-                    launch
+                    ~14% increase in new community creation in the month following the release
+                    of the &ldquo;Request to Join&rdquo; feature; ~39% of new communities opted in
+                    to Request to Join
                   </li>
-                  <li>~39% of new communities opted into request-to-join</li>
                   <li>Majority of surveyed users reported improved clarity</li>
                 </ul>
               </div>

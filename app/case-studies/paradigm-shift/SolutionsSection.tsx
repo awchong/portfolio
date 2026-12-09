@@ -100,13 +100,13 @@ export function SolutionsSection() {
               <span className={styles.solNum}>01</span>
               <p className={styles.solTitle}>Reframing the value proposition</p>
               <p className={styles.solBody}>
-                The initial value props were PM-drafted and growth-oriented — accurate internally,
+                The initial value props were PM-drafted and growth-oriented: accurate internally,
                 but not built around how a real user evaluates something new. I rewrote them around
                 user-centered needs surfaced by research: building community without the overhead
                 of a Facebook group, the appeal of scale, and the need to feel in control.
               </p>
               <p className={styles.solMetric}>
-                ~23% lift in new community creation within 6 weeks of NUX launch
+                ~23% rise in new community creation within 6 weeks of NUX launch, correlated with the new value props
               </p>
               <div className={styles.vpCards}>
                 {VP_CARDS.map((card) => (
@@ -132,16 +132,17 @@ export function SolutionsSection() {
               <p className={styles.solTitle}>Building a trust and safety content system</p>
               <p className={styles.solBody}>
                 Discoverability only works if users feel safe. I shaped the &ldquo;Request to
-                Join&rdquo; feature concept and its content experience — giving admins meaningful
+                Join&rdquo; feature concept and its content experience, giving admins meaningful
                 control over membership while clearly communicating the public nature of communities
                 to new members. I partnered with Legal to translate moderation requirements into
                 plain, reassuring language.
               </p>
               <p className={styles.sol02MetricA}>
-                ~14% increase in new community creation the month following launch
+                ~14% increase in new community creation in the month following the release
+                of the &ldquo;Request to Join&rdquo; feature
               </p>
               <p className={styles.sol02MetricB}>
-                ~39% of new communities opted into request-to-join
+                ~39% of new communities opted in to Request to Join
               </p>
               <div className={styles.sol02Images}>
                 {/*

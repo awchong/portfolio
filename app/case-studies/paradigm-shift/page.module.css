@@ -337,7 +337,7 @@
 .sol02Col {
   position: relative;
   width: 440px;
-  height: 473px;
+  height: 495px;
   flex-shrink: 0;
 }
 
@@ -357,7 +357,7 @@
 
 .sol02MetricB {
   position: absolute;
-  top: 247px;
+  top: 269px;
   left: 0;
   width: 440px;
   font-family: var(--font-sans), system-ui, sans-serif;
@@ -375,7 +375,7 @@
 */
 .sol02Images {
   position: absolute;
-  top: 294px;
+  top: 316px;
   left: 0;
   width: 440px;
   height: 179px;
