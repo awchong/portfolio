@@ -56,7 +56,7 @@ export default function Highlights() {
               Good content design leaves a mark, whatever form it takes
             </h1>
             <p className={styles.heroSubhead}>
-              Marketing creative, curriculum, and educational games: work that 
+              Educational games, curriculum, and marketing creative: work that 
               sharpened the instincts I bring to every product.
             </p>
           </div>
@@ -76,7 +76,7 @@ export default function Highlights() {
             <div className={styles.sectionLeft}>
               <div className={styles.itemBody}>
                 <p className={styles.mainText}>
-                  The challenge was making something inherently dry — commas — 
+                  The challenge was making something inherently dry (commas)
                   feel playful and worth coming back to, in a catalog of 44 
                   competing games.
                 </p>
@@ -120,8 +120,8 @@ export default function Highlights() {
             <div className={styles.sectionLeft}>
               <div className={styles.itemBody}>
                 <p className={styles.mainText}>
-                  Built a Common Core-aligned Language Arts skill library 
-                  spanning grades 3–12 — from spec to finished content.
+                  Built a Common Core-aligned language arts skill library 
+                  spanning grades 3–12, from spec to finished content.
                 </p>
                 <div className={styles.subGroup}>
                   <span className={styles.subLabel}>CONTRIBUTIONS</span>
@@ -182,7 +182,7 @@ export default function Highlights() {
                 <div className={styles.subGroup}>
                   <span className={styles.subLabel}>OUTCOME</span>
                   <p className={styles.outcomeBody}>
-                    Reached users at scale through Meta&rsquo;s global distribution channels. Note: I was also the content designer for the product itself.
+                    Launched globally across localized markets. I was also the content designer for Messenger Communities itself, so the campaign and the product spoke with one voice.
                   </p>
                 </div>
               </div>
