@@ -123,9 +123,9 @@ export default function Home() {
                 Unifying community messaging naming architecture across Messenger and Instagram
               </p>
               <p className={styles.csDesc}>
-                Reconciling years of fragmented, redundant naming across Instagram and Messenger into a
-                unified, localization-ready taxonomy built to scale across Meta&rsquo;s community
-                messaging ecosystem.
+                Reconciling two years of fractured, redundant naming across Instagram and Messenger
+                into a single unified taxonomy, localization-ready and built to scale across
+                Meta&rsquo;s community ecosystem.
               </p>
               <Link href="/case-studies/naming-architecture" className="cta-link">
                 <span>See more</span> <span className={styles.arrow}>→</span>
@@ -163,7 +163,7 @@ export default function Home() {
               <span className={styles.highlightsCategory}>Micro-learning game design</span>
               <p className={styles.highlightsTitle}>Commas game</p>
               <p className={styles.highlightsDesc}>
-                End-to-end design of a grammar mini-game that ranked 4th of 44 for user satisfaction.
+                End-to-end design of a grammar mini-game that ranked 4th of 44 for positive user feedback.
               </p>
             </div>
             <div className={styles.highlightsCard}>
