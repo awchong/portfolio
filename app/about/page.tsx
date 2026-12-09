@@ -40,7 +40,8 @@ export default function About() {
               <p>
                 My younger sibling is disabled and non-verbal. Watching my family
                 navigate systems of communication, and seeing what clicked versus what
-                failed, gave me an early, visceral education in clarity and empathy.
+                failed, was my first education in accessibility: when communication
+                breaks down, it&rsquo;s frequently the design that failed, not the person.
               </p>
               <p>
                 When I became a teacher in a dual immersion, full-inclusion classroom,
@@ -56,7 +57,7 @@ export default function About() {
               <p>
                 That instinct followed me into tech. As the sole content designer on a
                 zero-to-one product launch at Meta, I helped grow Messenger Communities
-                from nothing to 2M+ daily active users, applying the same thinking
+                from nothing to 2M+ daily users, applying the same thinking
                 I&rsquo;d honed in a classroom: meet people where they are, reduce
                 friction, and design for the edges.
               </p>
@@ -128,6 +129,15 @@ export default function About() {
               <h2 className={styles.careerTitle}>Skills</h2>
 
               <div className={styles.skillItem}>
+                <span className={styles.skillLabel}>UX &amp; content design</span>
+                <span className={styles.skillValue}>
+                  UX writing, content strategy, product thinking, content-first design,
+                  microcopy, system states, wireframing, design systems, information architecture,
+                  accessibility (WCAG 2.2), localization/internationalization, voice & tone
+                </span>
+              </div>
+
+              <div className={styles.skillItem}>
                 <span className={styles.skillLabel}>AI tools & workflows</span>
                 <span className={styles.skillValue}>
                   Prompt engineering, Claude (claude.ai, Claude Code, API), Gemini CLI, ChatGPT;
@@ -152,18 +162,8 @@ export default function About() {
               <div className={styles.skillItem}>
                 <span className={styles.skillLabel}>Marketing & brand</span>
                 <span className={styles.skillValue}>
-                  Social campaign creative, paid media content, cross-functional
-                  collaboration with brand and growth teams, adapting voice for marketing
-                  contexts across platforms
-                </span>
-              </div>
-
-              <div className={styles.skillItem}>
-                <span className={styles.skillLabel}>UX experience</span>
-                <span className={styles.skillValue}>
-                  UX writing, content strategy, product thinking, content-first design,
-                  microcopy, wireframing, design systems, information architecture,
-                  accessibility, localization/internationalization, voice & tone
+                  Social campaign creative, paid media content, voice adaptation for
+                  marketing contexts
                 </span>
               </div>
             </div>
@@ -179,7 +179,7 @@ export default function About() {
           <h2 className={styles.sectionTitle}>Personal</h2>
           <div className={styles.grid}>
             <div className={styles.textCol}>
-              <p>Barry&rsquo;s Bootcamp cult member; judo novice</p>
+              <p>Barry&rsquo;s Bootcamp devotee; green belt in judo (4th kyu)</p>
               <p>
                 Scuba diver; logged dives with manta rays, sea turtles, and sharks in
                 Raja Ampat
@@ -190,7 +190,7 @@ export default function About() {
               </p>
               <p>
                 Designing human-in-the-loop AI content workflows and conversational
-                experiences; built this site with Claude Code and Gemini CLI.
+                experiences; built this site with Claude Code and Gemini CLI
               </p>
             </div>
             <div className={styles.personalImage}>
