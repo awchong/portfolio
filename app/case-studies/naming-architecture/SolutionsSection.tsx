@@ -127,12 +127,12 @@ export function SolutionsSection() {
                   We each conducted a linguistic audit of our respective product areas to eliminate 
                   term drift and redundant naming patterns across both apps, then synthesized findings 
                   into a unified taxonomy. The goal was a single source of truth: consistent terms, 
-                  consistent definitions, consistent behavior — regardless of which app you were in.
+                  consistent definitions, consistent behavior, regardless of which app you were in.
                 </p>
                 <div className={styles.solMetrics}>
                   <p className={styles.solMetric}>Taxonomy reduced from 6 terms to 4</p>
                   <p className={styles.solMetric}>
-                    First-ever terminology alignment between Instagram and Messenger for community
+                    First terminology alignment between Instagram and Messenger for community
                     messaging products
                   </p>
                 </div>

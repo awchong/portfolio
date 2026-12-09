@@ -29,7 +29,7 @@ export default function NamingArchitecture() {
                 </div>
                 <p className={styles.heroSubhead}>
                   Reconciling two years of fractured, redundant naming across Instagram and
-                  Messenger into a single unified taxonomy — localization-ready and built to
+                  Messenger into a single unified taxonomy, localization-ready and built to
                   scale across Meta&rsquo;s community ecosystem.
                 </p>
               </div>
@@ -110,7 +110,7 @@ export default function NamingArchitecture() {
                     Channel and chat established as core primitives; community as meta-primitive
                   </li>
                   <li>
-                    Engineering, Product, and Legal provided a locked term database, reducing naming
+                    Engineering, Product, and Legal gained a locked term database, reducing naming
                     negotiation cycles
                   </li>
                   <li>Leadership approved the naming architecture as the cross-product standard</li>
