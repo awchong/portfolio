@@ -23,8 +23,8 @@ export default function Home() {
             priority
           />
           <h1 className={styles.headline}>
-            <span className={styles.headlineLine}>Instructive</span>
-            <span className={styles.headlineLine}>&amp; impactful,</span>
+            <span className={styles.headlineLine}>Instructive</span>{' '}
+            <span className={styles.headlineLine}>&amp; impactful,</span>{' '}
             <span className={styles.headlineAccent}>by design</span>
           </h1>
           <p className={styles.heroBody}>
@@ -42,7 +42,7 @@ export default function Home() {
           <div className={styles.sectionDivider} />
           <div className={styles.sectionHeader}>
             <h2 className={styles.sectionLabel}>Case Studies</h2>
-            <span className={styles.sectionCount}>03</span>
+            <span className={styles.sectionCount} aria-hidden="true">03</span>
           </div>
           <div className={styles.sectionDivider} />
 

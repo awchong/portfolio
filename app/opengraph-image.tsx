@@ -55,7 +55,7 @@ export default async function Image() {
         >
           <span>Instructive</span>
           <span>{"& impactful,"}</span>
-          <span style={{ color: "#b87350", fontStyle: "italic" }}>by design</span>
+          <span style={{ color: "#a86644", fontStyle: "italic" }}>by design</span>
         </div>
       </div>
     ),

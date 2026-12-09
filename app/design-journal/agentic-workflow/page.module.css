@@ -333,7 +333,7 @@
 .diagramFigure {
   margin: 0;                                  /* reset <figure> default margins */
   padding: 32px;                              /* uniform — matches horizontal inset */
-  background-color: rgba(184, 115, 80, 0.05); /* 5% terracotta — subtle warm field */
+  background-color: rgba(168, 102, 68, 0.05); /* 5% terracotta — subtle warm field */
   border: 1px solid var(--color-black);
   border-radius: 24px;
   box-sizing: border-box;

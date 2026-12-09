@@ -106,7 +106,7 @@
 
 .input::placeholder,
 .textarea::placeholder {
-  color: #c0c0be;
+  color: var(--color-gray);
 }
 
 .textarea {

@@ -10,7 +10,7 @@
   --color-black:      #111110;
   --color-gray:       #767672;
   --color-line:       #e8e8e6;
-  --color-terracotta: #b87350;
+  --color-terracotta: #a86644; /* deepened from #b87350 to meet WCAG AA 4.5:1 on white */
 
   /* --- Typography scale --- */
   /* Font families set by next/font/google via --font-serif / --font-sans */

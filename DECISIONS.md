@@ -4,7 +4,7 @@
 
 ### Colors
 - --white, --black, --gray, --line (4 tokens)
-- Terracotta (#B87350): used for row/index numbers, "Allen Chong" wordmark
+- Terracotta (#A86644, deepened from #B87350 in Dec 2026 for WCAG AA 4.5:1 on white): used for row/index numbers, "Allen Chong" wordmark
   (Home only — gray on CS pages), active nav states, pull quote border rules,
   and hover states
 - Warmer palette explored in Figma v2 but not yet in code
@@ -200,7 +200,7 @@ All three case study pages are finalized and ready for Figma layout.
 - Do not bottom-align (breaks image-to-copy connection); do not top-align (makes layout look accidental). Middle-align is the intentional compositional choice.
 
 ### Outcome — pull quote treatment
-- Left border rule added: 3px wide rectangle, color #B87350 (terracotta), height 34px (text h=26 + 4px top/bottom padding)
+- Left border rule added: 3px wide rectangle, color #A86644 (terracotta), height 34px (text h=26 + 4px top/bottom padding)
 - Quote text shifted 15px right (to x=255) with width trimmed to 705px to maintain 960px right edge
 - Quote remains Instrument Serif Italic, 16px, #767672 — border rule alone provides sufficient distinction
 - Rationale: the border signals a considered design element without adding typographic weight that would compete with the section headings
@@ -236,7 +236,7 @@ Audit confirmed all typography and layout values are consistent across CS01, CS0
 | Hero title | Instrument Serif Regular, 48px, lh 1.15 |
 | Hero subhead | Instrument Sans Regular, 15.6px, lh 1.6 |
 | Hero coral metric | Removed from hero (2026-04-14) — impact lives in Solutions + Outcome, not the hero |
-| Pull quote border | 3px wide, #b87350, 34px tall (CS01 + CS02 only; CS03 has no user quote) |
+| Pull quote border | 3px wide, #a86644, 34px tall (CS01 + CS02 only; CS03 has no user quote) |
 | Left content edge | x = 240px across all three frames |
 | Section padding | 40px top + bottom |
 | Section-to-section gap | 1px divider only (no margin) |
