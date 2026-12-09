@@ -18,7 +18,7 @@ export default function AgenticWorkflow() {
                   <div className={styles.heroBreadcrumb}>
                     <span className={styles.heroIndex}>Journal Entry / 01</span>
                     <span className={styles.heroChips}>
-                      Agentic Orchestration · Multi-model Workflows · Requirement Engineering
+                      Agentic Orchestration · Multi-model Workflows · Requirements Engineering
                     </span>
                   </div>
                   <h1 className={styles.heroTitle}>
@@ -26,7 +26,7 @@ export default function AgenticWorkflow() {
                   </h1>
                 </div>
                 <p className={styles.heroSubhead}>
-                  How I rebuilt my portfolio from scratch using a native agentic workflow — and
+                  How I rebuilt my portfolio from scratch using a native agentic workflow, and
                   what I learned doing it.
                 </p>
               </div>
@@ -65,7 +65,7 @@ export default function AgenticWorkflow() {
               zero experience with coding. The learning curve was steep. I was
               internalizing React Server Components, debugging hydration errors
               I didn&rsquo;t fully understand yet, and making meaningful architectural
-              decisions — all at the same time, all solo, with no one to gut-check
+              decisions. All at the same time, all solo, with no one to gut-check
               anything with.
             </p>
             <p style={{ marginTop: '24px' }}>
@@ -99,7 +99,7 @@ export default function AgenticWorkflow() {
                   <span className={styles.sectionLabel}>Takeaways</span>
                   <div className={styles.challengeBody}>
                     <p>
-                      The site shipped (you're looking at it!). But the more useful outcome was the workflow I
+                      The site shipped (you&rsquo;re looking at it!). But the more useful outcome was the workflow I
                       developed along the way.
                     </p>
                     <p style={{ marginTop: '24px' }}>
@@ -122,7 +122,7 @@ export default function AgenticWorkflow() {
                       A few things I&rsquo;m carrying into future work:
                     </p>
                     <ul className={styles.outcomeList} style={{ marginTop: '16px' }}>
-                      <li>Requirement engineering is the unglamorous thing that makes everything else work better</li>
+                      <li>Requirements engineering is the unglamorous thing that makes everything else work better</li>
                       <li>Structured state files aren&rsquo;t documentation overhead, they&rsquo;re how you maintain continuity across sessions</li>
                       <li>A multi-model pipeline only scales if the handoffs are intentional, not ad hoc</li>
                     </ul>
@@ -137,7 +137,7 @@ export default function AgenticWorkflow() {
                   </p>
                   <ul className={styles.outcomeList} style={{ marginTop: '16px' }}>
                     <li>Writing a Claude skill that automates the handoff between Claude and Gemini CLI entirely, so the pipeline runs without me manually switching between them</li>
-                    <li>Using Claude Opus for strategy and speccing now that I have more headroom — having offloaded the grunt work to Gemini CLI (which has much higher usage limits even at free tier), I want to see if Opus produces better specs and higher quality exemplars upstream, and whether that has meaningful downstream effects on Gemini&rsquo;s output quality</li>
+                    <li>Using Claude Opus for strategy and speccing now that I have more headroom. Having offloaded the grunt work to Gemini CLI (which has much higher usage limits, even at the free tier), I want to see if Opus produces better specs and higher quality exemplars upstream, and whether that has meaningful downstream effects on Gemini&rsquo;s output quality</li>
                   </ul>
                   <p style={{ marginTop: '24px' }}>
                     This project gave me enough firsthand understanding of where the friction
@@ -149,7 +149,7 @@ export default function AgenticWorkflow() {
                   <div className={styles.methodsBold}>
                     <p>Agentic Orchestration</p>
                     <p>Multi-model Workflows</p>
-                    <p>Requirement Engineering</p>
+                    <p>Requirements Engineering</p>
                   </div>
                   <div className={styles.methodsRegular}>
                     <p>Context Management</p>

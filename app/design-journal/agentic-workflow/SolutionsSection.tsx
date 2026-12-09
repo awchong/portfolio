@@ -46,7 +46,7 @@ export function SolutionsSection() {
           </div>
 
           {/* ── Sol 02 — Split variant: two text-only columns ───────────────────
-              Left: Writing prompts. Right: Ditching Figma.
+              Left: Writing prompts. Right: Rethinking Figma's role.
               Right column carries no index number — numbering is per solution
               row (01/02/03), not per column; Split right is supporting text. */}
           <div className={styles.splitRow}>
@@ -75,10 +75,10 @@ export function SolutionsSection() {
               </div>
             </div>
 
-            {/* Right: Ditching Figma (mostly) */}
+            {/* Right: Rethinking Figma's role (for a solo build) */}
             <div className={styles.splitRightCol}>
               <span className={styles.solNum}>03</span>
-              <p className={styles.solTitle}>Ditching Figma (mostly)</p>
+              <p className={styles.solTitle}>Rethinking Figma&rsquo;s role (for a solo build)</p>
               <div className={styles.solBody}>
                 <p>
                   I started this project the way I&rsquo;d always started projects: design in
@@ -87,16 +87,19 @@ export function SolutionsSection() {
                   the codebase.
                 </p>
                 <p style={{ marginTop: '16px' }}>
-                  It didn&rsquo;t last long. Once I saw how quickly we could spin up hi-fidelity
+                  It didn&rsquo;t last long. Once I saw how quickly I could spin up high-fidelity
                   previews directly in code, going back to Figma started to feel like an
-                  unnecessary detour. I was essentially doing the work twice. So I mostly
-                  stopped &mdash; and the build got faster almost immediately.
+                  unnecessary detour. In a multidisciplinary org, Figma is essential for
+                  aligning PMs, designers, and engineers around a shared source of truth,
+                  governing multi-product design systems, and letting teams stress-test
+                  complex flows before engineering commits.
                 </p>
                 <p style={{ marginTop: '16px' }}>
-                  In hindsight, I think I was unconsciously mapping an old mental model onto
-                  a new kind of workflow. The design-then-handoff sequence made sense when two
-                  different people were doing those two things. When it&rsquo;s just you and
-                  an AI that can do both, that boundary dissolves pretty quickly.
+                  But on a solo, content-first build with no stakeholders to align and no
+                  handoff to manage, that dynamic changes. Maintaining both a Figma file and
+                  a live codebase meant doing the work twice, especially when DECISIONS.md
+                  was already serving as my single source of truth. Once I shifted to
+                  exploring directly in code, the build got faster almost immediately.
                 </p>
               </div>
             </div>

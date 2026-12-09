@@ -37,7 +37,7 @@ export function AgenticWorkflowDiagram() {
           <p className={styles.contentTitle}>Refine &amp; redirect</p>
           <p className={styles.contentBody}>
             Review output, update design system or big-picture direction<br />
-            as needed — then hand back
+            as needed, then hand back
           </p>
           <p className={styles.contentLoop}>↻ Returns to Execute until the work is done</p>
         </div>
