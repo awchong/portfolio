@@ -257,3 +257,48 @@
     text-underline-offset: 2px;
   }
 }
+
+/* ============================================================
+   Phones (<600px) — two-row nav
+   The wordmark plus four links need ~430px in one row, wider than
+   a phone. Row 1: wordmark. Row 2: links spread across the width.
+   Dropdowns anchor to the links row (not the toggle) so the long
+   journal title can't run off the right edge.
+   ============================================================ */
+
+@media (max-width: 599px) {
+  .nav {
+    height: auto;
+    flex-wrap: wrap;
+    row-gap: 14px;
+    padding: 16px 20px 14px;
+  }
+
+  .navSpacer {
+    display: none;
+  }
+
+  .wordmark {
+    flex-basis: 100%;
+  }
+
+  .links {
+    position: relative;
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .csMenu {
+    position: static;
+  }
+
+  .csMenu::after {
+    height: 14px;
+  }
+
+  .csDropdown {
+    top: calc(100% + 14px);
+    left: 0;
+  }
+}

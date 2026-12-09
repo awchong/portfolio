@@ -755,6 +755,24 @@
     width: 100%;
   }
 
+  /* Split and Feature rows: stack at the same threshold as Solutions.
+     Two fixed 440px columns + 80px gap need 960px; below that they overflow. */
+  .splitRow,
+  .featureRow {
+    flex-direction: column;
+    gap: 56px;
+  }
+
+  .splitLeftCol,
+  .splitRightCol,
+  .featureTextCol {
+    width: 100%;
+  }
+
+  .featureImgCol {
+    width: 100%;
+  }
+
   /* Continuation prose — reset the desktop alignment offset, simple top gap */
   .outcomeRight {
     width: 100%;

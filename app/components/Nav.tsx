@@ -68,15 +68,18 @@ export default function Nav() {
     return () => document.removeEventListener('click', handleClickOutside);
   }, [expanded, djExpanded]);
 
-  // Collapse on scroll — only in dropdown mode (<820px) where the menu obscures content.
-  // The inline slide-reveal (≥820px) sits in the nav bar and doesn't need scroll dismissal.
+  // Collapse on scroll at every width: scrolling signals attention has moved to the
+  // page, so an open submenu (dropdown or inline reveal) is just a distraction.
   useEffect(() => {
     if (!expanded && !djExpanded) return;
     function handleScroll() {
-      if (window.innerWidth < 820) {
-        setExpanded(false);
-        setDjExpanded(false);
-      }
+      setExpanded(false);
+      setDjExpanded(false);
+      setHoverActive(false);
+      setDjHoverActive(false);
+      // A clicked toggle keeps focus, and :focus-within would keep its dropdown visible
+      const active = document.activeElement as HTMLElement | null;
+      if (active && navRef.current?.contains(active)) active.blur();
     }
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
@@ -96,6 +99,9 @@ export default function Nav() {
     } else {
       setExpanded(true);
       justClosedRef.current = false;
+      // Only one menu open at a time (on phones both dropdowns share one anchor)
+      setDjExpanded(false);
+      setDjHoverActive(false);
     }
   }
 
@@ -109,6 +115,9 @@ export default function Nav() {
     } else {
       setDjExpanded(true);
       djJustClosedRef.current = false;
+      // Only one menu open at a time (on phones both dropdowns share one anchor)
+      setExpanded(false);
+      setHoverActive(false);
     }
   }
 
@@ -156,7 +165,17 @@ export default function Nav() {
         <div
           className={`${styles.csMenu} ${dropdownShowing ? styles.csMenuExpanded : ''}`}
           onMouseEnter={() => {
-            if (!justClosedRef.current) setHoverActive(true);
+            if (justClosedRef.current) return;
+            setHoverActive(true);
+            // Dropdown mode (<820px): hovering this menu dismisses the other one,
+            // so only the most recently engaged submenu is visible.
+            if (window.innerWidth < 820) {
+              setDjExpanded(false);
+              setDjHoverActive(false);
+              // A clicked toggle keeps focus, and :focus-within also shows its dropdown
+              const active = document.activeElement as HTMLElement | null;
+              if (active && navRef.current?.contains(active)) active.blur();
+            }
           }}
           onMouseLeave={() => {
             setHoverActive(false);
@@ -230,7 +249,17 @@ export default function Nav() {
         <div
           className={`${styles.csMenu} ${djDropdownShowing ? styles.csMenuExpanded : ''}`}
           onMouseEnter={() => {
-            if (!djJustClosedRef.current) setDjHoverActive(true);
+            if (djJustClosedRef.current) return;
+            setDjHoverActive(true);
+            // Dropdown mode (<820px): hovering this menu dismisses the other one,
+            // so only the most recently engaged submenu is visible.
+            if (window.innerWidth < 820) {
+              setExpanded(false);
+              setHoverActive(false);
+              // A clicked toggle keeps focus, and :focus-within also shows its dropdown
+              const active = document.activeElement as HTMLElement | null;
+              if (active && navRef.current?.contains(active)) active.blur();
+            }
           }}
           onMouseLeave={() => {
             setDjHoverActive(false);

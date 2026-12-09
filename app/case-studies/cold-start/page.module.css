@@ -441,6 +441,7 @@
 
 .methodsGrid {
   display: flex;
+  flex-wrap: wrap; /* lets the second column drop below on phones */
   gap: 16px;
   align-items: flex-start;
 }
