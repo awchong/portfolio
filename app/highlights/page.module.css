@@ -150,6 +150,11 @@
   margin: 0;
 }
 
+/* Contributions: real list markup for screen readers, shown without bullets */
+.plainList {
+  list-style: none;
+}
+
 .outcomeBody {
   font-family: var(--font-sans), system-ui, sans-serif;
   font-size: 13.6px;

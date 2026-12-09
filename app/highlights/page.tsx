@@ -82,11 +82,11 @@ export default function Highlights() {
                 </p>
                 <div className={styles.subGroup}>
                   <span className={styles.subLabel}>CONTRIBUTIONS</span>
-                  <p className={styles.itemText}>
-                    Designed the game from the ground up: spec, mechanics, and all instructional copy<br />
-                    Leaned into a quirky, whimsical content voice to make even the driest rules feel like a game worth playing<br />
-                    Managed a small team of contract writers to scale production
-                  </p>
+                  <ul className={`${styles.itemText} ${styles.plainList}`} role="list">
+                    <li>Designed the game from the ground up: spec, mechanics, and all instructional copy</li>
+                    <li>Leaned into a quirky, whimsical content voice to make even the driest rules feel like a game worth playing</li>
+                    <li>Managed a small team of contract writers to scale production</li>
+                  </ul>
                 </div>
                 <div className={styles.subGroup}>
                   <span className={styles.subLabel}>OUTCOME</span>
@@ -125,11 +125,11 @@ export default function Highlights() {
                 </p>
                 <div className={styles.subGroup}>
                   <span className={styles.subLabel}>CONTRIBUTIONS</span>
-                  <p className={styles.itemText}>
-                    Authored specs and content for several flagship skills, including comparing literary illustrations, classifying logical fallacies, and correcting errors in everyday use<br />
-                    Managed a team of 12 writers and editors to scale production across grade levels<br />
-                    Wrote all prompts, explanations, and instructional language
-                  </p>
+                  <ul className={`${styles.itemText} ${styles.plainList}`} role="list">
+                    <li>Authored specs and content for several flagship skills, including comparing literary illustrations, classifying logical fallacies, and correcting errors in everyday use</li>
+                    <li>Managed a team of 12 writers and editors to scale production across grade levels</li>
+                    <li>Wrote all prompts, explanations, and instructional language</li>
+                  </ul>
                 </div>
                 <div className={styles.subGroup}>
                   <span className={styles.subLabel}>OUTCOME</span>
@@ -173,11 +173,11 @@ export default function Highlights() {
                 </p>
                 <div className={styles.subGroup}>
                   <span className={styles.subLabel}>CONTRIBUTIONS</span>
-                  <p className={styles.itemText}>
-                    Conceptualized and wrote all campaign content: copy, captions, and CTAs across placements<br />
-                    Co-created storyboard and creative direction with the marketing team<br />
-                    Signed off on final design and coordinated localization across markets
-                  </p>
+                  <ul className={`${styles.itemText} ${styles.plainList}`} role="list">
+                    <li>Conceptualized and wrote all campaign content: copy, captions, and CTAs across placements</li>
+                    <li>Co-created storyboard and creative direction with the marketing team</li>
+                    <li>Signed off on final design and coordinated localization across markets</li>
+                  </ul>
                 </div>
                 <div className={styles.subGroup}>
                   <span className={styles.subLabel}>OUTCOME</span>
@@ -221,11 +221,11 @@ export default function Highlights() {
                 </p>
                 <div className={styles.subGroup}>
                   <span className={styles.subLabel}>CONTRIBUTIONS</span>
-                  <p className={styles.itemText}>
-                    Pitched the concept: leveraging existing in-app content as the creative hook<br />
-                    Wrote all copy variations<br />
-                    Collaborated with Growth Marketing and an external agency, iterating based on performance data and platform metrics
-                  </p>
+                  <ul className={`${styles.itemText} ${styles.plainList}`} role="list">
+                    <li>Pitched the concept: leveraging existing in-app content as the creative hook</li>
+                    <li>Wrote all copy variations</li>
+                    <li>Collaborated with Growth Marketing and an external agency, iterating based on performance data and platform metrics</li>
+                  </ul>
                 </div>
                 <div className={styles.subGroup}>
                   <span className={styles.subLabel}>OUTCOME</span>
