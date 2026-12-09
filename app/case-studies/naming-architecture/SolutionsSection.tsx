@@ -106,7 +106,12 @@ export function SolutionsSection() {
                 onClick={() => setActive(SOL01_IMAGE)}
                 role="button"
                 tabIndex={0}
-                onKeyDown={(e) => e.key === 'Enter' && setActive(SOL01_IMAGE)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault(); // Space would otherwise scroll the page
+                    setActive(SOL01_IMAGE);
+                  }
+                }}
                 aria-label={`Enlarge: ${SOL01_IMAGE.caption}`}
               >
                 <Image
@@ -144,7 +149,12 @@ export function SolutionsSection() {
                   onClick={() => setActive(SOL02_BEFORE_IMAGE)}
                   role="button"
                   tabIndex={0}
-                  onKeyDown={(e) => e.key === 'Enter' && setActive(SOL02_BEFORE_IMAGE)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault(); // Space would otherwise scroll the page
+                      setActive(SOL02_BEFORE_IMAGE);
+                    }
+                  }}
                   aria-label={`Enlarge: ${SOL02_BEFORE_IMAGE.caption}`}
                 >
                   <Image
@@ -159,7 +169,12 @@ export function SolutionsSection() {
                   onClick={() => setActive(SOL02_AFTER_IMAGE)}
                   role="button"
                   tabIndex={0}
-                  onKeyDown={(e) => e.key === 'Enter' && setActive(SOL02_AFTER_IMAGE)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault(); // Space would otherwise scroll the page
+                      setActive(SOL02_AFTER_IMAGE);
+                    }
+                  }}
                   aria-label={`Enlarge: ${SOL02_AFTER_IMAGE.caption}`}
                 >
                   <Image
@@ -196,7 +211,12 @@ export function SolutionsSection() {
                   onClick={() => setActive(SOL03_IMAGE)}
                   role="button"
                   tabIndex={0}
-                  onKeyDown={(e) => e.key === 'Enter' && setActive(SOL03_IMAGE)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault(); // Space would otherwise scroll the page
+                      setActive(SOL03_IMAGE);
+                    }
+                  }}
                   aria-label={`Enlarge: ${SOL03_IMAGE.caption}`}
                 >
                   <Image

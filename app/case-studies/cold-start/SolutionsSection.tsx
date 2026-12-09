@@ -100,7 +100,12 @@ export function SolutionsSection() {
                       onClick={() => setActive(img)}
                       role="button"
                       tabIndex={0}
-                      onKeyDown={(e) => e.key === 'Enter' && setActive(img)}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault(); // Space would otherwise scroll the page
+                          setActive(img);
+                        }
+                      }}
                       aria-label={`Enlarge: ${img.caption}`}
                     >
                       <Image
@@ -137,7 +142,12 @@ export function SolutionsSection() {
                   onClick={() => setActive(SOL02_IMAGE)}
                   role="button"
                   tabIndex={0}
-                  onKeyDown={(e) => e.key === 'Enter' && setActive(SOL02_IMAGE)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault(); // Space would otherwise scroll the page
+                      setActive(SOL02_IMAGE);
+                    }
+                  }}
                   aria-label={`Enlarge: ${SOL02_IMAGE.caption}`}
                 >
                   <Image
@@ -180,7 +190,12 @@ export function SolutionsSection() {
                     onClick={() => setActive(SOL03_IMAGE)}
                     role="button"
                     tabIndex={0}
-                    onKeyDown={(e) => e.key === 'Enter' && setActive(SOL03_IMAGE)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault(); // Space would otherwise scroll the page
+                        setActive(SOL03_IMAGE);
+                      }
+                    }}
                     aria-label={`Enlarge: ${SOL03_IMAGE.caption}`}
                   >
                     <Image

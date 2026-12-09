@@ -116,7 +116,12 @@ export function SolutionsSection() {
                     onClick={() => setActive(card)}
                     role="button"
                     tabIndex={0}
-                    onKeyDown={(e) => e.key === 'Enter' && setActive(card)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault(); // Space would otherwise scroll the page
+                        setActive(card);
+                      }
+                    }}
                     aria-label={`Enlarge: ${card.caption}`}
                   >
                     <p className={styles.vpCardTitle}>{card.title}</p>
@@ -158,7 +163,12 @@ export function SolutionsSection() {
                     onClick={() => setActive(img)}
                     role="button"
                     tabIndex={0}
-                    onKeyDown={(e) => e.key === 'Enter' && setActive(img)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault(); // Space would otherwise scroll the page
+                        setActive(img);
+                      }
+                    }}
                     aria-label={`Enlarge: ${img.caption}`}
                     style={{ cursor: 'pointer' }}
                   >
