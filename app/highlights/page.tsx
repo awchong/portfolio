@@ -91,7 +91,7 @@ export default function Highlights() {
                 <div className={styles.subGroup}>
                   <span className={styles.subLabel}>OUTCOME</span>
                   <p className={styles.outcomeBody}>
-                    Ranked 4th out of 44 for positive user feedback.
+                    Ranked 4th of 44 for positive user feedback.
                   </p>
                 </div>
               </div>

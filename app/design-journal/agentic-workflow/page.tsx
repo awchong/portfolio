@@ -110,7 +110,7 @@ export default function AgenticWorkflow() {
                       about it.
                     </p>
                     <p style={{ marginTop: '24px' }}>
-                      Getting to that pipeline wasn&rsquo;t clean though. Early on I was using
+                      Getting to that pipeline wasn&rsquo;t clean, though. Early on I was using
                       Claude and Gemini interchangeably, which created a Frankenstein situation
                       fast: inconsistent code, layout decisions that contradicted each other,
                       no clear source of truth. I had to stop, assess what each model was
@@ -123,7 +123,7 @@ export default function AgenticWorkflow() {
                     </p>
                     <ul className={styles.outcomeList} style={{ marginTop: '16px' }}>
                       <li>Requirements engineering is the unglamorous thing that makes everything else work better</li>
-                      <li>Structured state files aren&rsquo;t documentation overhead, they&rsquo;re how you maintain continuity across sessions</li>
+                      <li>Structured state files aren&rsquo;t documentation overhead; they&rsquo;re how you maintain continuity across sessions</li>
                       <li>A multi-model pipeline only scales if the handoffs are intentional, not ad hoc</li>
                     </ul>
                   </div>
@@ -137,7 +137,7 @@ export default function AgenticWorkflow() {
                   </p>
                   <ul className={styles.outcomeList} style={{ marginTop: '16px' }}>
                     <li>Writing a Claude skill that automates the handoff between Claude and Gemini CLI entirely, so the pipeline runs without me manually switching between them</li>
-                    <li>Using Claude Opus for strategy and speccing now that I have more headroom. Having offloaded the grunt work to Gemini CLI (which has much higher usage limits, even at the free tier), I want to see if Opus produces better specs and higher quality exemplars upstream, and whether that has meaningful downstream effects on Gemini&rsquo;s output quality</li>
+                    <li>Using Claude Opus for strategy and speccing now that I have more headroom. Having offloaded the grunt work to Gemini CLI (which has much higher usage limits, even at the free tier), I want to see if Opus produces better specs and higher-quality exemplars upstream, and whether that has meaningful downstream effects on Gemini&rsquo;s output quality</li>
                   </ul>
                   <p style={{ marginTop: '24px' }}>
                     This project gave me enough firsthand understanding of where the friction

@@ -126,6 +126,7 @@
   line-height: var(--lh-normal);     /* 1.6 */
   color: var(--color-gray);
   max-width: 680px;
+  text-wrap: balance;              /* even line lengths; no lone word on the last line */
   margin: 0;
 }
 

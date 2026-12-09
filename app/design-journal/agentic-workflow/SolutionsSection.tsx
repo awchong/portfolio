@@ -60,8 +60,8 @@ export function SolutionsSection() {
                   Once I had the pipeline and the state files in place, the last piece was
                   tightening how I actually wrote prompts. Less describing what I wanted,
                   more specifying the full picture: the context, the constraints, what done
-                  looked like, and what to avoid. I&rsquo;d sometimes even ask AI to pressure
-                  test my prompts before executing, to anticipate edge cases and areas of
+                  looked like, and what to avoid. I&rsquo;d sometimes even ask AI to pressure-test
+                  my prompts before executing, to anticipate edge cases and areas of
                   confusion. The shift was from a conversational style to a more declarative
                   one: less back-and-forth, more upfront articulation.
                 </p>

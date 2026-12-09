@@ -44,7 +44,7 @@ export default function About() {
                 breaks down, it&rsquo;s frequently the design that failed, not the person.
               </p>
               <p>
-                When I became a teacher in a dual immersion, full-inclusion classroom,
+                When I became a teacher in a dual-immersion, full-inclusion classroom,
                 the challenge wasn&rsquo;t just language. It was designing learning
                 experiences that could meet every student where they were. The same
                 lesson had to challenge a gifted reader, support an English learner,

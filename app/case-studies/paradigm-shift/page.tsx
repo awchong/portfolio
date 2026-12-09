@@ -116,19 +116,19 @@ export default function ParadigmShift() {
               <h2 className={styles.sectionLabel}>Methods &amp; Disciplines</h2>
               <div className={styles.methodsGrid}>
                 <div className={styles.methodsBold}>
-                  <p>Product positioning</p>
-                  <p>Trust &amp; safety</p>
-                  <p>UX writing</p>
+                  <p>Product Positioning</p>
+                  <p>Trust &amp; Safety</p>
+                  <p>UX Writing</p>
                 </div>
                 <div className={styles.methodsRegular}>
-                  <p>A/B testing</p>
-                  <p>Content strategy</p>
-                  <p>Cross-functional collaboration</p>
-                  <p>Instructional design</p>
-                  <p>Mental model design</p>
+                  <p>A/B Testing</p>
+                  <p>Content Strategy</p>
+                  <p>Cross-functional Collaboration</p>
+                  <p>Instructional Design</p>
+                  <p>Mental Model Design</p>
                   <p>Onboarding</p>
-                  <p>User research</p>
-                  <p>Value proposition design</p>
+                  <p>User Research</p>
+                  <p>Value Proposition Design</p>
                 </div>
               </div>
             </div>

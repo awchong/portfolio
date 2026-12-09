@@ -169,7 +169,7 @@ export function SolutionsSection() {
                 <span className={styles.solNum}>03</span>
                 <h3 className={styles.solTitle}>Reducing member cold start</h3>
                 <p className={styles.solBody}>
-                  Working with the product and design team, I helped shape three interconnected
+                  Working with the Product and Design teams, I helped shape three interconnected
                   solutions to reduce friction for new members: making the admin welcome banner
                   visible to all members on entry; introducing a pinned Main chat and customizable
                   chat sections to reduce ambiguity; and adding text previews and participant info

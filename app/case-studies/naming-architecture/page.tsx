@@ -42,7 +42,7 @@ export default function NamingArchitecture() {
                     cross-functional v-team of content designers spanning Instagram and Messenger. 
                     While the taxonomy work was collaborative, I owned the naming architecture
                     for my pillar, drove alignment across teams, brokered agreement on shared
-                    vocabulary, and led the linguistic audit for my pillar, one of the building blocks
+                    vocabulary, and led the linguistic audit, one of the building blocks
                     of the unified system. The naming change applied across all Instagram and
                     Messenger product orgs and teams that touched community messaging.
                   </p>
