@@ -33,7 +33,7 @@ export default function AgenticWorkflow() {
             </div>
             <Image
               src="/images/design-journal/agentic-workflow/slide-deck-short.png"
-              alt=""
+              alt="Thumbnails of ten slides from my first portfolio, a slide deck covering my background, the Commas game, and an Elevate ad campaign."
               width={4748}
               height={1224}
               className={styles.heroSlideImg}

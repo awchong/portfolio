@@ -136,7 +136,7 @@ export function SolutionsSection() {
             <div className={styles.featureImgCol}>
               <Image
                 src="/images/design-journal/agentic-workflow/2x_ROUNDED_decisions-markdown.png"
-                alt=""
+                alt="Screenshot of DECISIONS.md open in VS Code: a running log of locked-in design decisions, from color tokens and typography to layout and component specs."
                 width={5464}
                 height={6352}
                 className={styles.featureDecisionsImg}
