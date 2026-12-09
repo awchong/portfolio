@@ -81,7 +81,7 @@ export function SolutionsSection() {
     <>
       <section className={styles.solutions}>
         <div className="container">
-          <span className={styles.sectionLabel}>Solutions</span>
+          <h2 className={styles.sectionLabel}>Solutions</h2>
 
           <div className={styles.solutionsContent}>
 
@@ -89,9 +89,9 @@ export function SolutionsSection() {
             <div className={styles.sol01Block}>
               <div>
                 <span className={styles.solNum}>01</span>
-                <p className={styles.solTitle}>
+                <h3 className={styles.solTitle}>
                   Architecting &ldquo;community&rdquo; as a meta-primitive
-                </p>
+                </h3>
                 <p className={styles.solBody}>
                   The core problem was structural: &ldquo;community&rdquo; meant different things
                   to different teams. I led cross-functional efforts to redefine it not as a UI
@@ -122,7 +122,7 @@ export function SolutionsSection() {
             <div className={styles.sol02Block}>
               <div>
                 <span className={styles.solNum}>02</span>
-                <p className={styles.solTitle}>Developing a unified product taxonomy</p>
+                <h3 className={styles.solTitle}>Developing a unified product taxonomy</h3>
                 <p className={styles.solBody}>
                   We each conducted a linguistic audit of our respective product areas to eliminate 
                   term drift and redundant naming patterns across both apps, then synthesized findings 
@@ -178,7 +178,7 @@ export function SolutionsSection() {
               {/* Sol 03 text */}
               <div className={styles.sol03Text}>
                 <span className={styles.solNum}>03</span>
-                <p className={styles.solTitle}>Future-proofing for new verticals</p>
+                <h3 className={styles.solTitle}>Future-proofing for new verticals</h3>
                 <p className={styles.solBody}>
                   The naming system needed to scale beyond general-interest communities into
                   segment-specific models like schools and subscriptions without requiring new

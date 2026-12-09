@@ -46,7 +46,7 @@ export default function AgenticWorkflow() {
       {/* ── Context ── */}
       <section className={styles.challenge}>
         <div className="container">
-          <span className={styles.sectionLabel}>Context</span>
+          <h2 className={styles.sectionLabel}>Context</h2>
           <div className={styles.challengeBody}>
             <p>
               My portfolio has seen a few iterations over the years. The first version was
@@ -96,7 +96,7 @@ export default function AgenticWorkflow() {
 
               <div className={styles.outcomeLeft}>
                 <div className={styles.outcomeResults}>
-                  <span className={styles.sectionLabel}>Takeaways</span>
+                  <h2 className={styles.sectionLabel}>Takeaways</h2>
                   <div className={styles.challengeBody}>
                     <p>
                       The site shipped (you&rsquo;re looking at it!). But the more useful outcome was the workflow I
@@ -144,7 +144,7 @@ export default function AgenticWorkflow() {
                     lives to actually spec both of those out properly.
                   </p>
                 </div>
-                <span className={styles.sectionLabel} style={{ marginTop: '32px' }}>Tools &amp; Logic</span>
+                <h2 className={styles.sectionLabel} style={{ marginTop: '32px' }}>Tools &amp; Logic</h2>
                 <div className={styles.methodsGrid} style={{ marginTop: '24px' }}>
                   <div className={styles.methodsBold}>
                     <p>Agentic Orchestration</p>

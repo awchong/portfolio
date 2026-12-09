@@ -8,7 +8,7 @@ export function SolutionsSection() {
   return (
     <section className={styles.solutions}>
       <div className="container">
-        <span className={styles.sectionLabel}>My Approach</span>
+        <h2 className={styles.sectionLabel}>My Approach</h2>
 
         <div className={styles.solutionsContent}>
 
@@ -20,7 +20,7 @@ export function SolutionsSection() {
             {/* Left: text */}
             <div className={styles.sol01Col}>
               <span className={styles.solNum}>01</span>
-              <p className={styles.solTitle}>Building the pipeline</p>
+              <h3 className={styles.solTitle}>Building the pipeline</h3>
               <div className={styles.solBody}>
                 <p>
                   The real shift was stopping to think about the workflow itself instead of
@@ -54,7 +54,7 @@ export function SolutionsSection() {
             {/* Left: Writing prompts that did more work upfront */}
             <div className={styles.splitLeftCol}>
               <span className={styles.solNum}>02</span>
-              <p className={styles.solTitle}>Writing prompts that did more work upfront</p>
+              <h3 className={styles.solTitle}>Writing prompts that did more work upfront</h3>
               <div className={styles.solBody}>
                 <p>
                   Once I had the pipeline and the state files in place, the last piece was
@@ -78,7 +78,7 @@ export function SolutionsSection() {
             {/* Right: Rethinking Figma's role (for a solo build) */}
             <div className={styles.splitRightCol}>
               <span className={styles.solNum}>03</span>
-              <p className={styles.solTitle}>Rethinking Figma&rsquo;s role (for a solo build)</p>
+              <h3 className={styles.solTitle}>Rethinking Figma&rsquo;s role (for a solo build)</h3>
               <div className={styles.solBody}>
                 <p>
                   I started this project the way I&rsquo;d always started projects: design in
@@ -116,7 +116,7 @@ export function SolutionsSection() {
             {/* Left: text */}
             <div className={styles.featureTextCol}>
               <span className={styles.solNum}>04</span>
-              <p className={styles.solTitle}>Solving the context problem</p>
+              <h3 className={styles.solTitle}>Solving the context problem</h3>
               <div className={styles.solBody}>
                 <p>
                   Early on I was re-explaining the same decisions over and over at the start

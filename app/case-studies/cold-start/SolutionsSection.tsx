@@ -70,7 +70,7 @@ export function SolutionsSection() {
     <>
       <section className={styles.solutions}>
         <div className="container">
-          <span className={styles.sectionLabel}>Solutions</span>
+          <h2 className={styles.sectionLabel}>Solutions</h2>
 
           <div className={styles.solutionsContent}>
 
@@ -80,7 +80,7 @@ export function SolutionsSection() {
               {/* Sol 01 — Dynamic invite banner for admins */}
               <div className={styles.sol01Col}>
                 <span className={styles.solNum}>01</span>
-                <p className={styles.solTitle}>Dynamic invite banner for admins</p>
+                <h3 className={styles.solTitle}>Dynamic invite banner for admins</h3>
                 <p className={styles.solBody}>
                   To address the blank-slate problem admins faced after creation, I designed an
                   invite banner with dynamic content and a progress bar that surfaced data showing
@@ -117,7 +117,7 @@ export function SolutionsSection() {
               {/* Sol 02 — Customizable welcome banner */}
               <div className={styles.sol02Col}>
                 <span className={styles.solNum}>02</span>
-                <p className={styles.solTitle}>Customizable welcome banner</p>
+                <h3 className={styles.solTitle}>Customizable welcome banner</h3>
                 <p className={styles.solBody}>
                   I designed a lightweight but high-visibility welcome banner that gave admins a
                   tool to greet members and set the tone from day one. Deliberately low-effort to
@@ -157,7 +157,7 @@ export function SolutionsSection() {
               {/* Sol 03 text — left column */}
               <div className={styles.sol03TextCol}>
                 <span className={styles.solNum}>03</span>
-                <p className={styles.solTitle}>Reducing member cold start</p>
+                <h3 className={styles.solTitle}>Reducing member cold start</h3>
                 <p className={styles.solBody}>
                   Working with the product and design team, I helped shape three interconnected
                   solutions to reduce friction for new members: making the admin welcome banner

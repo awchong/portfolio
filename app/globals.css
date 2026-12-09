@@ -68,6 +68,13 @@
   padding: 0;
 }
 
+/* Headings carry document structure for screen readers; their look comes from
+   each component's class, exactly as when they were divs, spans and paragraphs */
+h1, h2, h3, h4, h5, h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
 html {
   height: 100%;
   -webkit-text-size-adjust: 100%;

@@ -22,11 +22,11 @@ export default function Home() {
             className={styles.avatar}
             priority
           />
-          <div className={styles.headline}>
+          <h1 className={styles.headline}>
             <span className={styles.headlineLine}>Instructive</span>
             <span className={styles.headlineLine}>&amp; impactful,</span>
             <span className={styles.headlineAccent}>by design</span>
-          </div>
+          </h1>
           <p className={styles.heroBody}>
             I&rsquo;ve designed products at scale for <strong>Meta</strong>. I&rsquo;ve created educational
             experiences for learners of all ages. Whether I&rsquo;m in big tech or a small classroom,
@@ -41,7 +41,7 @@ export default function Home() {
         <div className="container">
           <div className={styles.sectionDivider} />
           <div className={styles.sectionHeader}>
-            <span className={styles.sectionLabel}>Case Studies</span>
+            <h2 className={styles.sectionLabel}>Case Studies</h2>
             <span className={styles.sectionCount}>03</span>
           </div>
           <div className={styles.sectionDivider} />
@@ -53,9 +53,9 @@ export default function Home() {
                 <span className={styles.csIndex}>01</span>
                 <span className={styles.csChips}>Product Positioning · Trust &amp; Safety · UX Writing</span>
               </div>
-              <p className={styles.csTitle}>
+              <h3 className={styles.csTitle}>
                 Launching a new product category inside a private-messaging app
-              </p>
+              </h3>
               <p className={styles.csDesc}>
                 Owning the product positioning for a zero-to-one launch that required users to
                 rethink what Messenger is. Building the trust architecture that made
@@ -86,9 +86,9 @@ export default function Home() {
                 <span className={styles.csIndex}>02</span>
                 <span className={styles.csChips}>Behavioral Design · Engagement &amp; Retention · Onboarding</span>
               </div>
-              <p className={styles.csTitle}>
+              <h3 className={styles.csTitle}>
                 Solving a two-sided cold start problem, from day one
-              </p>
+              </h3>
               <p className={styles.csDesc}>
                 Using targeted UXR to diagnose why new communities stagnated after launch.
                 Crafting behavioral nudges and social scaffolding to drive first-week engagement
@@ -119,9 +119,9 @@ export default function Home() {
                 <span className={styles.csIndex}>03</span>
                 <span className={styles.csChips}>Content Strategy · Localization · Taxonomy Design</span>
               </div>
-              <p className={styles.csTitle}>
+              <h3 className={styles.csTitle}>
                 Unifying community messaging naming architecture across Messenger and Instagram
-              </p>
+              </h3>
               <p className={styles.csDesc}>
                 Reconciling two years of fractured, redundant naming across Instagram and Messenger
                 into a single unified taxonomy, localization-ready and built to scale across
@@ -152,7 +152,7 @@ export default function Home() {
       <section className={styles.highlights}>
         <div className="container">
           <div className={styles.highlightsHeader}>
-            <span className={styles.sectionLabel}>Highlights</span>
+            <h2 className={styles.sectionLabel}>Highlights</h2>
             <Link href="/highlights" className="cta-link">
               <span>See more</span> <span className={styles.arrow}>→</span>
             </Link>
@@ -161,14 +161,14 @@ export default function Home() {
           <div className={styles.highlightsGrid}>
             <div className={styles.highlightsCard}>
               <span className={styles.highlightsCategory}>Micro-learning game design</span>
-              <p className={styles.highlightsTitle}>Commas game</p>
+              <h3 className={styles.highlightsTitle}>Commas game</h3>
               <p className={styles.highlightsDesc}>
                 End-to-end design of a grammar mini-game that ranked 4th of 44 for positive user feedback.
               </p>
             </div>
             <div className={styles.highlightsCard}>
               <span className={styles.highlightsCategory}>Curriculum design</span>
-              <p className={styles.highlightsTitle}>Language arts skill library</p>
+              <h3 className={styles.highlightsTitle}>Language arts skill library</h3>
               <p className={styles.highlightsDesc}>
                 A suite of interactive ELA skills covering logical fallacies, literary analysis,
                 and everyday grammar, scaled across grades 3&ndash;12 for IXL&rsquo;s core curriculum.
@@ -176,7 +176,7 @@ export default function Home() {
             </div>
             <div className={styles.highlightsCard}>
               <span className={styles.highlightsCategory}>Content marketing</span>
-              <p className={styles.highlightsTitle}>Back-to-school &amp; growth campaigns</p>
+              <h3 className={styles.highlightsTitle}>Back-to-school &amp; growth campaigns</h3>
               <p className={styles.highlightsDesc}>
                 Full-funnel campaign work for <strong>Meta</strong> and <strong>Elevate</strong>: concept, copy, and
                 creative direction across global and performance channels.
@@ -190,7 +190,7 @@ export default function Home() {
       <div className={styles.navDivider} />
       <section className={styles.about}>
         <div className="container">
-          <span className={styles.sectionLabel}>About</span>
+          <h2 className={styles.sectionLabel}>About</h2>
           <p className={styles.aboutBody}>
             Before designing for big tech, I spent years in education: teaching, then
             state-level assessment development and curriculum design. That background

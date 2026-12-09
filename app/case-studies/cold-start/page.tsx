@@ -66,7 +66,7 @@ export default function ColdStart() {
       {/* ── Challenge ── */}
       <section className={styles.challenge}>
         <div className="container">
-          <span className={styles.sectionLabel}>Challenge</span>
+          <h2 className={styles.sectionLabel}>Challenge</h2>
           <p className={styles.challengeBody}>
             When Messenger Communities launched, the focus was on creation. But after the initial
             invite blast, many communities went quiet. Admins didn&rsquo;t know how to start the
@@ -91,7 +91,7 @@ export default function ColdStart() {
 
             <div className={styles.outcomeLeft}>
               <div className={styles.outcomeResults}>
-                <span className={styles.sectionLabel}>Outcome</span>
+                <h2 className={styles.sectionLabel}>Outcome</h2>
                 <ul className={styles.outcomeList}>
                   <li>Average member count: 2.7 → 5.3</li>
                   <li>Per-user message sends: 1.9 → 5.1 in the first week</li>
@@ -121,7 +121,7 @@ export default function ColdStart() {
             </div>
 
             <div className={styles.outcomeRight}>
-              <span className={styles.sectionLabel}>Methods &amp; Disciplines</span>
+              <h2 className={styles.sectionLabel}>Methods &amp; Disciplines</h2>
               <div className={styles.methodsGrid}>
                 <div className={styles.methodsBold}>
                   <p>Behavioral Design</p>

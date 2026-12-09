@@ -19,7 +19,10 @@ const instrumentSans = Instrument_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Allen Chong",
+  title: {
+    default: "Allen Chong",
+    template: "%s · Allen Chong",
+  },
   description: "Senior content designer and learning strategist. Instructive & impactful, by design.",
 };
 
@@ -35,7 +38,7 @@ export default function RootLayout({
     >
       <body>
         <Nav />
-        {children}
+        <main>{children}</main>
         <ContactFormModal />
       </body>
     </html>

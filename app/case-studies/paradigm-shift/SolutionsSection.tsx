@@ -91,14 +91,14 @@ export function SolutionsSection() {
     <>
       <section className={styles.solutions}>
         <div className="container">
-          <span className={styles.sectionLabel}>Solutions</span>
+          <h2 className={styles.sectionLabel}>Solutions</h2>
 
           <div className={styles.solutionsGrid}>
 
             {/* Sol 01 — Reframing the value proposition */}
             <div className={styles.sol01Col}>
               <span className={styles.solNum}>01</span>
-              <p className={styles.solTitle}>Reframing the value proposition</p>
+              <h3 className={styles.solTitle}>Reframing the value proposition</h3>
               <p className={styles.solBody}>
                 The initial value props were PM-drafted and growth-oriented: accurate internally,
                 but not built around how a real user evaluates something new. I rewrote them around
@@ -129,7 +129,7 @@ export function SolutionsSection() {
             {/* Sol 02 — Building a trust and safety content system */}
             <div className={styles.sol02Col}>
               <span className={styles.solNum}>02</span>
-              <p className={styles.solTitle}>Building a trust and safety content system</p>
+              <h3 className={styles.solTitle}>Building a trust and safety content system</h3>
               <p className={styles.solBody}>
                 Discoverability only works if users feel safe. I shaped the &ldquo;Request to
                 Join&rdquo; feature concept and its content experience, giving admins meaningful

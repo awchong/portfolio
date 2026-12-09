@@ -68,7 +68,7 @@ export default function NamingArchitecture() {
       {/* ── Challenge ── */}
       <section className={styles.challenge}>
         <div className="container">
-          <span className={styles.sectionLabel}>Challenge</span>
+          <h2 className={styles.sectionLabel}>Challenge</h2>
           <p className={styles.challengeBody}>
             Across Instagram and Messenger, the same feature had accumulated two years of naming debt
             from independent teams building in parallel. Instagram called it a &ldquo;social channel.&rdquo;
@@ -99,7 +99,7 @@ export default function NamingArchitecture() {
 
             <div className={styles.outcomeLeft}>
               <div className={styles.outcomeResults}>
-                <span className={styles.sectionLabel}>Outcome</span>
+                <h2 className={styles.sectionLabel}>Outcome</h2>
                 <ul className={styles.outcomeList}>
                   <li>Taxonomy reduced from 6 terms to 4</li>
                   <li>
@@ -121,7 +121,7 @@ export default function NamingArchitecture() {
             </div>
 
             <div className={styles.outcomeRight}>
-              <span className={styles.sectionLabel}>Methods &amp; Disciplines</span>
+              <h2 className={styles.sectionLabel}>Methods &amp; Disciplines</h2>
               <div className={styles.methodsGrid}>
                 <div className={styles.methodsBold}>
                   <p>Content Strategy</p>

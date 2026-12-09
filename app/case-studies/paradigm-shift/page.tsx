@@ -67,7 +67,7 @@ export default function ParadigmShift() {
       {/* ── Challenge ── */}
       <section className={styles.challenge}>
         <div className="container">
-          <span className={styles.sectionLabel}>Challenge</span>
+          <h2 className={styles.sectionLabel}>Challenge</h2>
           <p className={styles.challengeBody}>
             Messenger has always meant private communication between friends and family, a mental
             model reinforced by the rollout of end-to-end encryption in 2023–24. Messenger
@@ -92,7 +92,7 @@ export default function ParadigmShift() {
 
             <div className={styles.outcomeLeft}>
               <div className={styles.outcomeResults}>
-                <span className={styles.sectionLabel}>Outcome</span>
+                <h2 className={styles.sectionLabel}>Outcome</h2>
                 <ul className={styles.outcomeList}>
                   <li>~23% rise in new community creation within 6 weeks of NUX launch, correlated with the new value props</li>
                   <li>
@@ -113,7 +113,7 @@ export default function ParadigmShift() {
             </div>
 
             <div className={styles.outcomeRight}>
-              <span className={styles.sectionLabel}>Methods &amp; Disciplines</span>
+              <h2 className={styles.sectionLabel}>Methods &amp; Disciplines</h2>
               <div className={styles.methodsGrid}>
                 <div className={styles.methodsBold}>
                   <p>Product positioning</p>
