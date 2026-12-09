@@ -71,7 +71,7 @@ export default function ColdStart() {
             When Messenger Communities launched, the focus was on creation. But after the initial
             invite blast, many communities went quiet. Admins didn&rsquo;t know how to start the
             conversation, and members didn&rsquo;t know what to do once they arrived. We were
-            seeing a double-sided cold start problem that threatened the product&rsquo;s long-term
+            seeing a two-sided cold start problem that threatened the product&rsquo;s long-term
             retention.
           </p>
         </div>
@@ -94,11 +94,11 @@ export default function ColdStart() {
                 <span className={styles.sectionLabel}>Outcome</span>
                 <ul className={styles.outcomeList}>
                   <li>Average member count: 2.7 → 5.3</li>
-                  <li>Per-user message sends: 1.9 → 5.1 in first week</li>
+                  <li>Per-user message sends: 1.9 → 5.1 in the first week</li>
                   <li>Active participation stabilized at ~28%</li>
                   <li>
-                    Welcome banner component organically adopted across Messenger; integrated into
-                    design system
+                    Welcome banner component organically adopted across Messenger and integrated into
+                    the design system
                   </li>
                 </ul>
               </div>

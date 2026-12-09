@@ -128,7 +128,8 @@ export function SolutionsSection() {
                     Per-user message sends: 1.9 → 5.1 in the first week
                   </p>
                   <p className={styles.solMetric}>
-                    Component later adopted across Messenger and integrated into the design system
+                    Welcome banner component organically adopted across Messenger and integrated into
+                    the design system
                   </p>
                 </div>
                 <div
